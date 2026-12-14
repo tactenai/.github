@@ -1,0 +1,47 @@
+name: Bug report
+description: Something in t10 doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for the report. For a security problem, don't file it here: see SECURITY.md.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: What you did, what you expected, and what happened instead.
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Start the light stack with `docker compose up`
+        2. Sign in as ...
+        3. ...
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Release tag (e.g. v2026.12.14.2), image tag, or commit.
+    validations:
+      required: true
+  - type: dropdown
+    id: how
+    attributes:
+      label: How you run it
+      options:
+        - t10-quickstart, light stack (compose.yml)
+        - t10-quickstart, full stack (compose.all.yml)
+        - t10-deploy on Kubernetes
+        - Hosted demo
+        - A component on its own
+        - Other
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Relevant log lines (`docker compose logs <service>`). Remove any keys or passwords.
+      render: text

@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Questions and ideas
+    url: https://github.com/xiant10/t10-quickstart/discussions
+    about: Ask how to do something or discuss an idea before filing an issue.
+  - name: Security problem
+    url: https://github.com/xiant10/t10-quickstart/security/advisories/new
+    about: Report a vulnerability privately.
