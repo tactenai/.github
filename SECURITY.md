@@ -4,10 +4,7 @@
 
 Please don't open a public issue for a security problem.
 
-Report it privately in one of these ways:
-
-- **GitHub:** on the affected repository, go to **Security → Report a vulnerability**. Private vulnerability reporting is turned on for every public t10 repository.
-- **Email:** [hi@tacten.ai](mailto:hi@tacten.ai), with "security" in the subject.
+Report it privately on GitHub: on the affected repository, go to **Security → Report a vulnerability**. Private vulnerability reporting is turned on for every public t10 repository.
 
 Include what you found, the affected repository and version (image tag or commit), and how to reproduce it. We'll confirm receipt within three working days, keep you posted while we fix it, and credit you in the release notes unless you'd rather we didn't.
 
