@@ -4,9 +4,9 @@ Thanks for taking the time. t10 is a set of small repositories, one per service,
 
 ## Where to start
 
-- **Try it first.** [t10-quickstart](https://github.com/xiant10/t10-quickstart) runs the platform with Docker Compose in about five minutes, or use the hosted demo linked from its README.
-- **Ask or propose in Discussions.** Questions, ideas and "is this a bug?" go to [t10-quickstart Discussions](https://github.com/xiant10/t10-quickstart/discussions).
-- **Pick an issue.** Issues labeled [`good first issue`](https://github.com/search?q=user%3Axiant10+label%3A%22good+first+issue%22+state%3Aopen&type=issues) are scoped so you can finish them without knowing the whole platform.
+- **Try it first.** [t10-quickstart](https://github.com/tactenai/t10-quickstart) runs the platform with Docker Compose in about five minutes, or use the hosted demo linked from its README.
+- **Ask or propose in Discussions.** Questions, ideas and "is this a bug?" go to [t10-quickstart Discussions](https://github.com/tactenai/t10-quickstart/discussions).
+- **Pick an issue.** Issues labeled [`good first issue`](https://github.com/search?q=org%3Atactenai+label%3A%22good+first+issue%22+state%3Aopen&type=issues) are scoped so you can finish them without knowing the whole platform.
 - **Not sure which repo?** Open the issue in t10-quickstart and we'll move it.
 
 ## Making a change
@@ -30,7 +30,7 @@ Each repository's `AGENTS.md` describes its layout and rules. It is written for 
 
 ### Conventions
 
-- Go services use the shared packages in [t10-modkit](https://github.com/xiant10/t10-modkit) (config, Postgres, HTTP JSON, telemetry). A repo keeps a copy of only the modkit packages it imports; don't edit those copies, change t10-modkit instead.
+- Go services use the shared packages in [t10-modkit](https://github.com/tactenai/t10-modkit) (config, Postgres, HTTP JSON, telemetry). A repo keeps a copy of only the modkit packages it imports; don't edit those copies, change t10-modkit instead.
 - Never commit build output or binaries. CI rejects them.
 - Configuration comes from environment variables, read in one place (`internal/config` in Go services).
 

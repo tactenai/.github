@@ -10,7 +10,7 @@ Include what you found, the affected repository and version (image tag or commit
 
 ## Supported versions
 
-t10 is under active development. Fixes go to `main` and into the next release; older releases aren't patched. Run the latest [t10-quickstart release](https://github.com/xiant10/t10-quickstart/releases) or the latest image tags.
+t10 is under active development. Fixes go to `main` and into the next release; older releases aren't patched. Run the latest [t10-quickstart release](https://github.com/tactenai/t10-quickstart/releases) or the latest image tags.
 
 ## Scope
 
