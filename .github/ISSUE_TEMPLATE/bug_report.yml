@@ -33,8 +33,8 @@ body:
     attributes:
       label: How you run it
       options:
-        - t10-quickstart, light stack (compose.yml)
-        - t10-quickstart, full stack (compose.all.yml)
+        - t10, light stack (compose.yml)
+        - t10, full stack (compose.all.yml)
         - t10-deploy on Kubernetes
         - Hosted demo
         - A component on its own
