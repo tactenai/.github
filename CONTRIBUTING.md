@@ -4,10 +4,10 @@ Thanks for taking the time. t10 is a set of small repositories, one per service,
 
 ## Where to start
 
-- **Try it first.** [t10-quickstart](https://github.com/tactenai/t10-quickstart) runs the platform with Docker Compose in about five minutes, or use the hosted demo linked from its README.
-- **Ask or propose in Discussions.** Questions, ideas and "is this a bug?" go to [t10-quickstart Discussions](https://github.com/tactenai/t10-quickstart/discussions).
+- **Try it first.** [t10](https://github.com/tactenai/t10) runs the platform with Docker Compose in about five minutes, or use the hosted demo linked from its README.
+- **Ask or propose in Discussions.** Questions, ideas and "is this a bug?" go to [t10 Discussions](https://github.com/tactenai/t10/discussions).
 - **Pick an issue.** Issues labeled [`good first issue`](https://github.com/search?q=org%3Atactenai+label%3A%22good+first+issue%22+state%3Aopen&type=issues) are scoped so you can finish them without knowing the whole platform.
-- **Not sure which repo?** Open the issue in t10-quickstart and we'll move it.
+- **Not sure which repo?** Open the issue in t10 and we'll move it.
 
 ## Making a change
 
