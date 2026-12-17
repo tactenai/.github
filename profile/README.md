@@ -1,4 +1,4 @@
-### t10: the agent platform small teams can't build themselves
+### t10: the agent platform for teams quickly build their own agentic workflows
 
 t10 is a self-hosted platform for running AI agents for a team. People sign in to their company's tenant, chat or talk with an agent, and the agent does real work for them: creates and routes tasks, answers from the team's documents, joins live voice calls. It always acts with exactly the permissions of the person who asked, and what it does can be confirmed or undone.
 
